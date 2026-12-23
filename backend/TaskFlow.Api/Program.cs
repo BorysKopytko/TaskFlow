@@ -20,6 +20,7 @@ builder.Services.Configure<TaskSettings>(builder.Configuration.GetSection("TaskS
 builder.Services.AddSingleton<ITaskRepository, InMemoryTaskRepository>();       // тримає дані між запитами
 builder.Services.AddSingleton<ICategoryRepository, InMemoryCategoryRepository>();
 builder.Services.AddScoped<ITaskService, TaskService>();
+builder.Services.AddScoped<ICategoryService, CategoryService>();
 
 
 var app = builder.Build();
