@@ -1,0 +1,1 @@
+Base path /api, JSON camelCase, enum as strings, errors in format of application/problem+json
