@@ -5,7 +5,7 @@ global using Microsoft.AspNetCore.Diagnostics;
 global using Microsoft.AspNetCore.Mvc;
 global using Microsoft.Extensions.Options;
 global using TaskFlow.Domain;
-//global using TaskFlow.Domain.Exceptions;
+global using TaskFlow.Domain.Exceptions;
 
 namespace TaskFlow.Api
 {
